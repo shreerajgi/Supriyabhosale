@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Women's Day</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background: linear-gradient(pink, white);
+    padding-top:100px;
+}
+
+h1{
+    color:#d63384;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    background:#d63384;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#menMsg{
+    display:none;
+    margin-top:20px;
+    font-size:18px;
+    color:#333;
+}
+</style>
+
+<script>
+function showMenMessage(){
+    document.getElementById("menMsg").style.display="block";
+}
+</script>
+</head>
+
+<body>
+
+<h1>Happy Women's Day 💐</h1>
+
+<p>
+A woman is the symbol of strength, love, patience and courage.  
+Today we celebrate every mother, sister, daughter and friend  
+who makes the world a better place.  
+You are powerful, inspiring and truly amazing. 🌸
+</p>
+
+<button onclick="showMenMessage()">Men Click Here</button>
+
+<div id="menMsg">
+<p>
+Dear Men 👨‍💼,  
+Today is a reminder to respect, support and celebrate the incredible women in your life.  
+Stand beside them, encourage their dreams and appreciate their strength.  
+A better world is created when men and women grow together. 🤝
+</p>
+</div>
+
+</body>
+</html>
